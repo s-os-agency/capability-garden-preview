@@ -54,7 +54,7 @@ for sample size, `statistical-power`; for existing evidence,
    then deliberately reopen ideation. This reduces early anchoring without
    mistaking an incomplete search for a research gap.
 7. Do not automatically select a “winner.” Scores are traceable decision aids;
-   qualitative judgment, uncertainty, feasibility, and ethics gates remain
+   qualitative judgment, uncertainty, feasibility, and ethics considerations remain
    controlling.
 
 ## Reproducible workflow
@@ -163,7 +163,7 @@ Absence from a bounded search does not establish novelty, and supportive
 literature does not validate a new mechanism. Reopen one short independent
 generation round after the evidence check.
 
-### 9. Apply feasibility, rigor, and ethics gates
+### 9. Apply feasibility, rigor, and ethics considerations
 
 Before advancing an idea, identify the appropriate domain review:
 
@@ -182,7 +182,7 @@ Before advancing an idea, identify the appropriate domain review:
   information to an external AI service.
 
 An ethics or feasibility concern may require redesign, controlled handling, or
-stopping. A high creativity score never overrides a gate.
+stopping. A high creativity score never substitutes for a material safety or ethics requirement.
 
 ### 10. Decide and log
 
@@ -192,7 +192,7 @@ The accountable human decision owner records:
 - raw ratings, uncertainty ranges, dissent, abstentions, and sensitivity
   results;
 - literature and review dates;
-- gate outcomes and required approvals;
+- review outcomes and decisions actually required;
 - decision, rationale, rejected alternatives, unresolved risks, owner, and
   revisit trigger.
 
@@ -280,7 +280,7 @@ are neither criterion averages nor confidence intervals. Input formats and inter
 - `references/facilitation_workflows.md` — ready-to-run individual, group, and
   asynchronous session protocols plus provenance templates.
 - `references/idea_evaluation.md` — criteria, scoring formula, uncertainty,
-  sensitivity analysis, gates, and decision logs.
+  sensitivity analysis, relevant criteria, and decision logs.
 - `references/responsible_ai.md` — accountable AI assistance, confidentiality,
   hallucination, homogenization, disclosure, dual-use, and integrity.
 - `references/sources.md` — dated primary studies and official guidance
