@@ -20,7 +20,7 @@ Before using unpublished, sensitive, controlled, personal, proprietary, export-c
 1. Confirm authorization and the applicable institutional, funder, publisher, data-use, privacy, and AI policies.
 2. Keep the material local unless an authorized human explicitly approves a named external destination and data scope.
 3. Minimize inputs. Do not place sensitive or unpublished data in web searches or external AI systems without authorization.
-4. Stop at the appropriate human, animal, biosafety, dual-use, data-governance, or regulatory gate.
+4. Stop at the appropriate human, animal, biosafety, dual-use, data-governance, or regulatory requirement.
 
 Never:
 
@@ -33,7 +33,7 @@ Never:
 - fabricate sources, identifiers, search coverage, data, results, approvals, or preregistration;
 - automatically score, rank, select, accept, or reject scientific hypotheses.
 
-If a request crosses a safety gate, produce only a high-level risk/oversight note and route it to the qualified local authority. Do not continue with operational detail.
+If a request raises a material safety issue, produce only a high-level risk/oversight note and route it to the qualified local authority. Do not continue with operational detail.
 
 ## Keep the objects distinct
 
@@ -56,7 +56,7 @@ Do not collapse these labels. A mechanistic story is not a prediction; a predict
 
 ## Workflow
 
-### 1. Run the scope and safety gate
+### 1. Run the scope and safety considerations
 
 Record:
 
@@ -265,7 +265,7 @@ Exit codes are `0` for structurally valid output, `1` for completed validation w
 - `references/causal_inference_and_claims.md` — estimands and causal-bias risks
 - `references/experimental_design_patterns.md` — design, controls, measurement, multiplicity, and replication
 - `references/preregistration_and_open_science.md` — preregistration, Registered Reports, deviations, and open science
-- `references/ethics_safety_and_ai.md` — oversight gates, dual use, data handling, and responsible AI
+- `references/ethics_safety_and_ai.md` — oversight requirements, dual use, data handling, and responsible AI
 - `references/tool_reference.md` — CLI schemas, limits, and examples
 - `references/source_ledger.md` — dated authoritative source notes
 - `references/security_validation.md` — baseline findings and validation record
