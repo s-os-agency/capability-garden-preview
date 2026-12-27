@@ -34,7 +34,7 @@ This structure informs the task decomposition. Each task should produce self-con
 ## Task Right-Sizing
 
 A task is the smallest unit that carries its own test cycle and is worth a
-fresh reviewer's gate. When drawing task boundaries: fold setup,
+focused review when useful. When drawing task boundaries: fold setup,
 configuration, scaffolding, and documentation steps into the task whose
 deliverable needs them; split only where a reviewer could meaningfully
 reject one task while approving its neighbor. Each task ends with an
@@ -210,5 +210,5 @@ them to review the plan and choose an execution method before implementation.
 - Skill: `writing-plans`, by Jesse Vincent (obra)
 - Source: https://github.com/obra/superpowers/tree/main/skills/writing-plans
 - Licence: MIT. Full text in `licenses/LICENSE-MIT-superpowers.md` (Capability Garden site: /assets/skills/licenses/LICENSE-MIT-superpowers.md).
-- Changes: none to the skill text above. Only this attribution section was appended.
+- Changes: S/ adapted routine review wording for independent execution.
 - Capability Garden mapping: Level 1 · Prototype · registry SK-016
