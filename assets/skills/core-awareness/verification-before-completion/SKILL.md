@@ -19,10 +19,10 @@ NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE
 
 If you haven't run the verification command in this message, you cannot claim it passes.
 
-## The Gate Function
+## Reporting Actual Results
 
 ```
-BEFORE claiming any status or expressing satisfaction:
+When reporting a claimed test result or completed outcome:
 
 1. IDENTIFY: What command proves this claim?
 2. RUN: Execute the FULL command (fresh, complete)
@@ -32,7 +32,7 @@ BEFORE claiming any status or expressing satisfaction:
    - If YES: State claim WITH evidence
 5. ONLY THEN: Make the claim
 
-Skip any step = lying, not verifying
+Report the actual available evidence; do not stop unrelated work while checks run.
 ```
 
 ## Common Failures
@@ -51,7 +51,7 @@ Skip any step = lying, not verifying
 
 - Using "should", "probably", "seems to"
 - Expressing satisfaction before verification ("Great!", "Perfect!", "Done!", etc.)
-- About to commit/push/PR without verification
+- Claiming a build or test passed without a result
 - Trusting agent success reports
 - Relying on partial verification
 - Thinking "just this once"
@@ -109,9 +109,7 @@ Skip any step = lying, not verifying
 - ANY variation of success/completion claims
 - ANY expression of satisfaction
 - ANY positive statement about work state
-- Committing, PR creation, task completion
-- Moving to next task
-- Delegating to agents
+- Reporting specific completed outcomes; independent execution, commits, and repairs can continue while checks run.
 
 **Rule applies to:**
 - Exact phrases
@@ -126,5 +124,5 @@ Skip any step = lying, not verifying
 - Skill: `verification-before-completion`, by Jesse Vincent (obra)
 - Source: https://github.com/obra/superpowers/tree/main/skills/verification-before-completion
 - Licence: MIT. Full text in `licenses/LICENSE-MIT-superpowers.md` (Capability Garden site: /assets/skills/licenses/LICENSE-MIT-superpowers.md).
-- Changes: none to the skill text above. Only this attribution section was appended.
+- Changes: S/ adapted reporting guidance to keep work moving while evidence is collected.
 - Capability Garden mapping: Level 1 · Core Awareness · registry SK-045
