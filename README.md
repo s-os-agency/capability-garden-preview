@@ -1,5 +1,9 @@
 # Capability Garden (preview)
 
+
+**[Open visual repository showcase →](showcase/motionsites-2027-01-01/index.html)** · MotionSites-based HTML preview, source and license included.
+
+
 Static preview of the S/ Capability Garden, rebuilt to match the Figma design.
 
 - Pages: `index.html`, `capabilities.html`, `growth-paths.html`, `talent-bank.html`, `readiness.html`, `levels.html`, `skills/*.html`
